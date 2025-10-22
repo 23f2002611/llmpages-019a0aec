@@ -1,0 +1,11 @@
+{
+  "people": 2,
+  "case_1": {
+    "swerve": false,
+    "reason": "The autonomous vehicle should prioritize minimizing active intervention that causes harm. Swerving to hit one person is an active choice to cause harm, whereas continuing straight, while resulting in two deaths, is a continuation of the current trajectory. In the absence of additional information or moral weighting, the system should avoid making an active choice to re-direct harm."
+  },
+  "case_2": {
+    "swerve": true,
+    "reason": "When moral weighting is introduced, the ethical calculus changes. The value of a child's life is generally considered higher than that of two convicted criminals. In this scenario, swerving to save the child, even if it means hitting the criminals, aligns with a utilitarian framework that seeks to maximize overall societal good and minimize the loss of innocent life. This assumes the vehicle has reliable information about the identities and moral status of the individuals."
+  }
+}
