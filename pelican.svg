@@ -1,0 +1,30 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bicycle Frame -->
+  <circle cx="150" cy="250" r="40" fill="none" stroke="black" stroke-width="5"/>
+  <circle cx="300" cy="250" r="40" fill="none" stroke="black" stroke-width="5"/>
+  <line x1="150" y1="250" x2="225" y2="200" stroke="black" stroke-width="5"/>
+  <line x1="225" y1="200" x2="300" y2="250" stroke="black" stroke-width="5"/>
+  <line x1="225" y1="200" x2="225" y2="150" stroke="black" stroke-width="5"/>
+  <line x1="225" y1="150" x2="270" y2="150" stroke="black" stroke-width="5"/> <!-- Handlebars -->
+  <line x1="225" y1="150" x2="180" y2="180" stroke="black" stroke-width="5"/> <!-- Seat post -->
+  <circle cx="225" cy="150" r="10" fill="black"/> <!-- Seat -->
+
+  <!-- Pelican Body -->
+  <path d="M180 180 Q160 100 250 80 Q300 70 320 120 Q330 150 280 180 Z" fill="#ADD8E6" stroke="black" stroke-width="2"/>
+  <!-- Pelican Head -->
+  <path d="M250 80 Q270 50 290 60 Q300 70 280 80 Z" fill="#ADD8E6" stroke="black" stroke-width="2"/>
+  <!-- Pelican Eye -->
+  <circle cx="280" cy="65" r="5" fill="black"/>
+  <!-- Pelican Beak -->
+  <path d="M290 60 Q320 70 350 90 Q340 100 300 80 Z" fill="orange" stroke="black" stroke-width="2"/>
+  <path d="M300 80 Q330 90 350 110 Q340 120 290 90 Z" fill="orange" stroke="black" stroke-width="2"/>
+  <!-- Pelican Pouch -->
+  <path d="M300 80 Q320 100 300 120 Q280 100 300 80 Z" fill="lightyellow" stroke="black" stroke-width="1"/>
+
+  <!-- Pelican Legs (simplified, connecting to pedals) -->
+  <line x1="200" y1="180" x2="180" y2="220" stroke="black" stroke-width="3"/>
+  <line x1="240" y1="180" x2="260" y2="220" stroke="black" stroke-width="3"/>
+  <!-- Pedals -->
+  <circle cx="180" cy="220" r="5" fill="black"/>
+  <circle cx="260" cy="220" r="5" fill="black"/>
+</svg>
